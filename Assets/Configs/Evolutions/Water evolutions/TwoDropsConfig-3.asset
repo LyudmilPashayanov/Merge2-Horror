@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b72332746789b41a27a405378028f3, type: 3}
+  m_Name: TwoDropsConfig-3
+  m_EditorClassIdentifier: 
+  _type: 0
+  _commonSettings:
+    _expanded: 1
+    _description: Merge to produce Leaf full of water
+    _splitCostSettings:
+      _currencyType: 2
+      _amount: 1
+    _sellCostSettings:
+      _currencyType: 0
+      _amount: 10
+    _unlockCostSettings:
+      _currencyType: 0
+      _amount: 100
+    _name: Two drops of Water
+    _icon: {fileID: 8196838751629904819, guid: fcfd3c3952bbfb14cb1a487456a19735, type: 3}
+    _isConsumable: 0
+    _consumableSettings:
+      _target: 0
+      _operation: 2
+      _value: 1
+  _generatorSettings:
+    _expanded: 1
+    _stack: 0
+    _minDrop: 3
+    _maxDrop: 15
+    _chargeTime: 15
+    _dropCount: 1
+    _skipChargeCostSettings:
+      _currencyType: 1
+      _amount: 4
+    _adSkip: 0
+    _charged: 0
+    _energyCost: 1
+    _isUnlimited: 1
+    _needOpen: 0
+    _openTime: 0
+    _skipOpenCostSettings:
+      _currencyType: 0
+      _amount: 0
+    _generateBlocked: 0
+    _generateItems: []
+  _id: 7dc22851-7002-4169-8ef7-b231acbe2a78
